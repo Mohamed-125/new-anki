@@ -9,7 +9,10 @@ if (!cached) {
 async function connectDB() {
   if (cached.conn) return cached.conn;
 
+<<<<<<< HEAD
   console.log("MONGO_DB_URL", process.env.MONGO_DB_URL);
+=======
+>>>>>>> f326b6b9158bbac493e512123fab0d0cef5b929c
   cached.conn = await mongoose.connect(process.env.MONGO_DB_URL);
 
   console.log("MongoDB connected");
@@ -17,4 +20,8 @@ async function connectDB() {
   return cached.conn;
 }
 
+<<<<<<< HEAD
 module.exports = connectDB;
+=======
+module.exports = connectDB;
+>>>>>>> f326b6b9158bbac493e512123fab0d0cef5b929c
