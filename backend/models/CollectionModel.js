@@ -146,8 +146,6 @@ CollectionSchema.pre(["findOneAndDelete", "deleteMany"], async function (next) {
     // Fetch all documents that match the query before deletion
     this._docsToDelete = await CollectionModel.find(query).lean();
   }
-
-  next();
 });
 
 CollectionSchema.post(["findOneAndDelete", "deleteMany"], async function () {

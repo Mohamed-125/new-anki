@@ -2,10 +2,6 @@ const UserModel = require("../models/UserModel");
 const jwt = require("jsonwebtoken");
 module.exports.registerUserController = async (req, res, next) => {
   const { password, email } = req.body;
-<<<<<<< HEAD
-
-=======
->>>>>>> f326b6b9158bbac493e512123fab0d0cef5b929c
   if (!password || !email) {
     return res.status(400).send("you have to enter you data");
   }
